@@ -1,0 +1,427 @@
+{
+  "project_info": {
+    "project_number": "588976083194",
+    "firebase_url": "https://oshop-21421.firebaseio.com",
+    "project_id": "oshop-21421",
+    "storage_bucket": "oshop-21421.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:7b2efd0baf6e0037",
+        "android_client_info": {
+          "package_name": "com.example.firebasemessagingflutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:0b4a833e0928c4a57b7943",
+        "android_client_info": {
+          "package_name": "com.example.justgrocery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:47099fe6ca67b5a97b7943",
+        "android_client_info": {
+          "package_name": "com.example.kiranawala_pos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:1b28ab078bb1ea527b7943",
+        "android_client_info": {
+          "package_name": "com.example.store_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:02615a4f94c6c1827b7943",
+        "android_client_info": {
+          "package_name": "com.kiranawala.ansimart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:db2cecb18e3ad14a7b7943",
+        "android_client_info": {
+          "package_name": "com.kiranawala.estore2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-426nnokcc8qh93lgo194iigftpgub7tj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kiranawala.estore2",
+            "certificate_hash": "e69e017c78d5882bf8129d96d291247109a847ee"
+          }
+        },
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:3342e7e75e2da4b37b7943",
+        "android_client_info": {
+          "package_name": "com.kiranawala.justgreenz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:5b07c76467bbdbf27b7943",
+        "android_client_info": {
+          "package_name": "com.kiranawala.kiranawala_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-0pgoqn0i3uk28jjn30e9hdh92s7mf0dc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kiranawala.kiranawala_admin",
+            "certificate_hash": "ac169e4b4ffddb997a234e8e13631592acdd0b84"
+          }
+        },
+        {
+          "client_id": "588976083194-6a8rvjbtqe0s334sflgju5h8f6aph0v4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kiranawala.kiranawala_admin",
+            "certificate_hash": "969c447b3b667abd108ec474710e705cb9089a8c"
+          }
+        },
+        {
+          "client_id": "588976083194-fno9mienvjjrt7r7msk3eabrgsk3mm54.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kiranawala.kiranawala_admin",
+            "certificate_hash": "b5aba08468e25aa280aeccb448f242350becaa9d"
+          }
+        },
+        {
+          "client_id": "588976083194-o7ct7hqc87ianq89lola3rqbu5gpbre0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kiranawala.kiranawala_admin",
+            "certificate_hash": "c6784786a847413984bd1ce24ffd437809ae5809"
+          }
+        },
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:0ef5c273a132f9f1",
+        "android_client_info": {
+          "package_name": "com.theminisupermarket.theminisupermarket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-bfrmlmgfdffaqpk0lpf7ngakfhtp408g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.theminisupermarket.theminisupermarket",
+            "certificate_hash": "969c447b3b667abd108ec474710e705cb9089a8c"
+          }
+        },
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588976083194:android:a61b661907bb86cf",
+        "android_client_info": {
+          "package_name": "in.kiranawala.store_manager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "588976083194-pdd280giac69pc124qprbh9d1nclq79v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "in.kiranawala.store_manager",
+            "certificate_hash": "d63dac54400920fe5c6ce3b4c379fad99086438a"
+          }
+        },
+        {
+          "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOeYeozKKTfPTcyOQLZT9f-AWVyueZcPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "588976083194-tml5h4j3ee9h6cdvjtlihd6m0q73cfmm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "588976083194-1i1fmgeit6dq08q11svdv476tea0kmn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kiranawala.7eleven"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
